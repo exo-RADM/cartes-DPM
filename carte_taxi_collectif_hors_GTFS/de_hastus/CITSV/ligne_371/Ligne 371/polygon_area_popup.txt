@@ -1,0 +1,7 @@
+<b>En zone rurale</b>
+L'embarquement et le débarquement se fait à une adresse ou une intersection.
+<br/>
+<b>En zone urbaine</b>
+L'embarquement et le débarquement se fait à aux arrêts indiqués sur la carte.
+<br/><br/>
+Mise en service de la ligne 371: 29 juin 2026

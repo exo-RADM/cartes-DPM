@@ -1,0 +1,76 @@
+{
+    "carte_titre": "Refonte du réseau Laurentides (nord, ouest et centre-est) - Comparaison entre le nouveau et l'ancien réseau",
+    "carte_sous_titre": "Développement et planification de la mobilité | Horaire de l'automne 2025 | Dernière mise à jour: {0}",
+    "polygones_nouveau_réseau": [
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (300)",
+               "chemin_polygone": "export_nouveau_reseau/polygone_taxis__nouveau_lau_nord.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (314)",
+               "chemin_polygone": "export_nouveau_reseau/taxi_314.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (316)",
+               "chemin_polygone": "export_nouveau_reseau/taxi_316.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (317)",
+               "chemin_polygone": "export_nouveau_reseau/taxi_317.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (318)",
+               "chemin_polygone": "export_nouveau_reseau/taxi_318.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (319)",
+               "chemin_polygone": "export_nouveau_reseau/taxi_319.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Transport à la demande - Boisbriand (fds)",
+               "chemin_polygone": "export_nouveau_reseau/TAD_Boisbriand.geojson"
+          }
+     ],
+     "polygones_ancien_réseau": [
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (LT14)",
+               "chemin_polygone": "export_ancien_reseau/taxi_LT14.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (LT16)",
+               "chemin_polygone": "export_ancien_reseau/taxi_LT16.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (LT18)",
+               "chemin_polygone": "export_ancien_reseau/taxi_LT18.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (LT19)",
+               "chemin_polygone": "export_ancien_reseau/taxi_LT19.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (LT21)",
+               "chemin_polygone": "export_ancien_reseau/taxi_LT21.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (LT25)",
+               "chemin_polygone": "export_ancien_reseau/taxi_LT25.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (T104)",
+               "chemin_polygone": "export_ancien_reseau/taxi_T104.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (T106)",
+               "chemin_polygone": "export_ancien_reseau/taxi_T106.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (T108)",
+               "chemin_polygone": "export_ancien_reseau/taxi_T108.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ Taxi collectif sur réservation (T110)",
+               "chemin_polygone": "export_ancien_reseau/taxi_T110.geojson"
+          }
+     ]
+}

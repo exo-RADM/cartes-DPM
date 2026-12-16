@@ -1,0 +1,45 @@
+{
+    "carte_titre": "Refonte du réseau Laurentides Nord - Comparaison entre le nouveau et l'ancien réseau",
+    "carte_sous_titre": "Développement et planification de la mobilité | Horaire de l'automne 2025 | Dernière mise à jour: {0}",
+    "lignes_nouveau_réseau": ["230",
+         "231",
+         "232",
+         "233",
+         "234",
+         "234",
+         "235",
+         "236",
+         "237",
+         "238",
+         "239",
+         "303",
+         "306",
+         "309",
+         "310",
+         "311",
+         "312",
+         "509",
+         "709"
+    ],
+    "lignes_ancien_réseau": [
+         "L9",
+         "L100",
+         "L101",
+         "L102",
+         "L103",
+         "L105",
+         "L107"
+    ],
+    "polygones_nouveau_réseau": [
+          {
+               "nom": "‎ ‎ ‎ ‎ Ligne de taxi collectif sur réservation (300)",
+               "chemin_polygone": "export_nouveau_reseau/polygone_taxis__nouveau_lau_nord.geojson"
+          }
+     ],
+     "polygones_ancien_réseau": [
+          {
+               "nom": "‎ ‎ ‎ ‎ Lignes de taxi collectif sur réservation",
+               "chemin_polygone": "export_ancien_reseau/polygone_taxis__actuels_lau_nord.geojson"
+          }
+     ]
+}

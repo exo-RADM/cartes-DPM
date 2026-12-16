@@ -1,0 +1,24 @@
+{
+    "carte_titre": "Refonte du réseau Lanaudière - Comparaison entre le nouveau et l'ancien réseau",
+    "carte_sous_titre": "Équipe <i>Planification de la mobilité et développement du territoire</i> | Réseau préliminaire | Dernière mise à jour: {0}",
+    "polygones_nouveau_réseau": [
+          {
+               "nom": "‎ ‎ ‎ ‎ TAD - Vieux Terrebonne",
+               "chemin_polygone": "export_nouveau_reseau/TAD_Vieux_terrebonne.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ TAD - Repentigny (fds)",
+               "chemin_polygone": "export_nouveau_reseau/TAD_Repentigny_fin_de_semaine.geojson"
+          },
+          {
+               "nom": "‎ ‎ ‎ ‎ TAD - Le Gardeur",
+               "chemin_polygone": "export_nouveau_reseau/TAD_Le_Gardeur.geojson"
+          }
+     ],
+     "polygones_ancien_réseau": [
+          {
+               "nom": "‎ ‎ ‎ ‎ TAD - Terrebonne",
+               "chemin_polygone": "export_ancien_reseau/TAD_actuel.geojson"
+          }  
+     ]
+}

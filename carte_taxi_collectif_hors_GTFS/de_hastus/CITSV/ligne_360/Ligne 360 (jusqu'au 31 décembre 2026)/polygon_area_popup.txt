@@ -1,0 +1,8 @@
+Ce service sur réservation permet de se déplacer d’une adresse ou un lieu situé sur la route 
+132, à l’un des 2 points de correspondance avec les lignes d’autobus 700 et 701, et vice versa.
+<br/>
+<br/>
+La zone desservie sur la route 132 se situe entre le chemin de Picardie (Varennes) et la limite territoriale entre Contrecoeur et Varennes.
+<br/>
+<br/>
+Pour plus d'information : https://exo.quebec/en/trip-planner/bus/CITSV
