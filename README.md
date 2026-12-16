@@ -20,7 +20,7 @@ python -m venv .venv
 ### Installer les dépendances
 
 ```powershell
-pip install geopandas pandas folium sqlalchemy matplotlib jupyter
+python -m pip install geopandas pandas folium sqlalchemy matplotlib jupyter openpyxl "psycopg[binary]" psycopg
 ```
 
 ## 2. Générer les cartes interactives
