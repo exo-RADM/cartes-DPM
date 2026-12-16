@@ -49,3 +49,5 @@ https://exo-radm.github.io/cartes-DPM/refonte_secteur_tm_asso.html
 Le nom du fichier dans l'URL doit correspondre au nom du fichier HTML téléversé.
 
 **Important :** Si les modifications ne sont pas visibles, effectuer une actualisation forcée avec **Ctrl + Shift + R** pour vider le cache du navigateur.
+
+Il serait également possible de pousser les mise à jour de cartes directement sur GitHub pages. Demandez à Copilot pour savoir comment faire.
